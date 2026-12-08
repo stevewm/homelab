@@ -17,9 +17,11 @@ jobs:
   lint:
     name: Linting
     runs-on: ubuntu-latest
+    timeout-minutes: 60
+
     steps:
       - name: Generate Token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: app-token
         with:
           client-id: '${{ secrets.BOTTY_HILL_CLIENT_ID }}'
@@ -32,7 +34,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - uses: jdx/mise-action@82a612c5ab8bcda7cc5db6b7e81a8e7584c3dc6e # v5.2.3
+      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
       - name: Run hk checks
@@ -44,11 +46,14 @@ jobs:
       always()
     name: Linting comment
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+
     permissions:
       pull-requests: write
+
     steps:
       - name: Generate Token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
         id: app-token
         with:
@@ -86,7 +91,7 @@ jobs:
             https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDJveWtyeXVtMzQ5aGUycDJsa2p5ODJ1cGNmcGMwZzNpd2ZveWs5dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Nx3PN1kaLGe94CJb2A/giphy.gif
 
       - id: set_message
-        run: | # zizmor: ignore[template-injection]
+        run: |
           if [ "${{ needs.lint.result }}" == "success" ]; then
             echo "message=✅ Linting **PASSED!** ✅<br /><br /> ![pass](${{ steps.success_gif.outputs.selected }})" >> "$GITHUB_OUTPUT"
           else

@@ -3,7 +3,7 @@
 apiVersion: grafana.integreatly.org/v1beta1
 kind: GrafanaDashboard
 metadata:
-  name: cloudflared
+  name: go-tapo-exporter
 spec:
   allowCrossNamespaceImport: true
   instanceSelector:

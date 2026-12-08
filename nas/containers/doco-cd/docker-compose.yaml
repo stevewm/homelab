@@ -1,0 +1,28 @@
+---
+services:
+  doco-cd:
+    image: ghcr.io/kimdre/doco-cd:0.140.1@sha256:86ef44617bb1280930a6a1edf6e74ac8f73139a5485151a30cabd94ab7fe4bb2
+
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - data:/data
+
+    environment:
+      TZ: Europe/Amsterdam
+      SELF_UPDATE_ENABLED: 'true'
+      SELF_UPDATE_STRATEGY: auto
+      DEPLOY_CONFIG_BASE_DIR: ./nas/containers
+      POLL_CONFIG: |
+        - url: https://github.com/stevewm/homelab.git
+          reference: main
+          interval: 300
+    restart: unless-stopped
+
+    healthcheck:
+      interval: 10s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+
+volumes:
+  data:

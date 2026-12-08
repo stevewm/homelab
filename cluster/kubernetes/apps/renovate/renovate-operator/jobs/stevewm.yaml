@@ -22,7 +22,7 @@ spec:
     - name: RENOVATE_ALLOWED_UNSAFE_EXECUTIONS
       value: |-
         ["mise"]
-  image: ghcr.io/renovatebot/renovate:44.186.2-full@sha256:e3bb0fbb6963d6568e9721ea939f5434d6b3041dd67014ea630d9554bcbdf4e4
+  image: ghcr.io/renovatebot/renovate:45.15.6-full@sha256:4ba495e60daf30796b36a79d591413d2e1df3c6f51f9366ae6ac092fec09bbb1
   parallelism: 5
   resources:
     requests:

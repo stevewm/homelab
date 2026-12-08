@@ -30,7 +30,7 @@ spec:
       verifyImages: true
       publicUrl: https://kf.stevewm.dev
       mcp: false
-      clusterPath: 'cluster/kubernetes'
+      clusterPath: 'cluster/kubernetes/flux'
     secret:
       existingSecret: konflate
     httpRoute:
