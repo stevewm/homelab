@@ -49,7 +49,7 @@ spec:
           romm:
             image:
               repository: ghcr.io/rommapp/romm
-              tag: 5.5.1@sha256:8ef53b3ea651c69644915fe762fabc3bc808407a152a0cd89ed1b3d744f8f100
+              tag: 5.5.2@sha256:c24812bfffcf0bb44448cd4501b4b8de6e6a45f896faf44e39bc989de701ba67
             probes:
               liveness: &probes
                 enabled: true
