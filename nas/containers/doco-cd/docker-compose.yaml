@@ -1,7 +1,7 @@
 ---
 services:
   doco-cd:
-    image: ghcr.io/kimdre/doco-cd:0.140.1@sha256:86ef44617bb1280930a6a1edf6e74ac8f73139a5485151a30cabd94ab7fe4bb2
+    image: ghcr.io/kimdre/doco-cd:0.142.0@sha256:ac8bcb185d163290f3f53d6819e0f5393b93a1b3fe269dca1f30e881d4567ba9
 
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
