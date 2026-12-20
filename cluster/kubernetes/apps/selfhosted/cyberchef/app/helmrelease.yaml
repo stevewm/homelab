@@ -49,7 +49,7 @@ spec:
           cyberchef:
             image:
               repository: ghcr.io/gchq/cyberchef
-              tag: 11.6.0@sha256:f1c28b80e0f9b81e6eae186a4b36a6cea522b7a70ae8fceed8cf157da4cc62f1
+              tag: 11.7.0@sha256:5b13e8c8bd766da40d9905987a6dc84059975535aa1f313bc82fe668ce3b9947
             probes:
               liveness:
                 enabled: true
