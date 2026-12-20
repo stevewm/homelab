@@ -9,4 +9,5 @@ resources:
   - ./cloudflared/ks.yaml
   - ./envoy-gateway/ks.yaml
   - ./external-dns/ks.yaml
+  - ./mikrotik-manager/ks.yaml
   - ./smtp-relay/ks.yaml
