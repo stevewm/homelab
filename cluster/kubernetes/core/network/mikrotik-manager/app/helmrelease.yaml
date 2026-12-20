@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/bjw-s-labs/helm-charts/main/charts/other/app-template/schemas/helmrelease-helm-v2.schema.json
+---
+apiVersion: helm.toolkit.fluxcd.io/v2
+kind: HelmRelease
+metadata:
+  name: &app mikrotik-manager
+spec:
+  interval: 30m
+  maxHistory: 3
+  chartRef:
+    kind: OCIRepository
+    name: mikrotik-manager
+  install:
+    remediation:
+      retries: -1
+  upgrade:
+    cleanupOnFail: true
+    remediation:
+      strategy: rollback
+      retries: -1
+  uninstall:
+    keepHistory: false
+  driftDetection:
+    mode: warn
+  values:
+    defaultPodOptions:
+      labels:
+        ingress.policy.home.arpa/envoy-internal: 'true'
+        egress.policy.home.arpa/deny-all: 'true'
+        egress.policy.home.arpa/lan: 'true'
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+        fsGroupChangePolicy: OnRootMismatch
+        seccompProfile:
+          type: RuntimeDefault
+
+    controllers:
+      mikrotik-manager:
+        defaultContainerOptions:
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: [ALL]
+
+        containers:
+          mikrotik-manager:
+            image:
+              repository: ghcr.io/hreskiv/mikr
+              tag: 2.17.0
+            env:
+              STORAGE_ADAPTER: sqlite
+            probes:
+              liveness:
+                enabled: true
+              readiness:
+                enabled: true
+            resources:
+              requests:
+                cpu: 50m
+                memory: 256Mi
+              limits:
+                memory: 1Gi
+
+    service:
+      mikrotik-manager:
+        ports:
+          http:
+            port: &port 3000
+          syslog-tcp:
+            port: 5514
+            protocol: TCP
+          syslog-udp:
+            port: 5514
+            protocol: UDP
+          traffic-flow:
+            port: 2055
+            protocol: UDP
+
+    route:
+      mikrotik-manager:
+        hostnames: ['mtm.stevewm.dev']
+        parentRefs:
+          - name: envoy-internal
+            namespace: network
+            sectionName: https
+        rules:
+          - backendRefs:
+              - identifier: *app
+                port: *port
+
+    persistence:
+      data:
+        accessMode: ReadWriteOnce
+        size: 5Gi
+        globalMounts:
+          - path: /app/data
+      tmp:
+        type: emptyDir
+        globalMounts:
+          - path: /tmp

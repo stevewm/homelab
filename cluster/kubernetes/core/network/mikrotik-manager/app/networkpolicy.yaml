@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://k8s-schemas.home-operations.com/cilium.io/ciliumnetworkpolicy_v2.json
+---
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: mikrotik-manager-telemetry
+spec:
+  endpointSelector:
+    matchLabels:
+      ingress.policy.home.arpa/envoy-internal: 'true'
+  ingress:
+    - fromCIDRSet:
+        - cidr: 10.0.0.0/8
+        - cidr: 172.16.0.0/12
+        - cidr: 192.168.0.0/16
+      toPorts:
+        - ports:
+            - port: '5514'
+              protocol: TCP
+            - port: '5514'
+              protocol: UDP
+            - port: '2055'
+              protocol: UDP
