@@ -9,7 +9,7 @@ spec:
   targetNamespace: *namespace
   commonMetadata:
     labels:
-      app.kubernetes.io/name: mikrotik-manager
+      app.kubernetes.io/name: &app mikrotik-manager
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/network/mikrotik-manager/app
@@ -21,3 +21,12 @@ spec:
   wait: true
   dependsOn:
     - name: core-envoy-gateway-gateway
+  components:
+    - ../../../../components/volsync/hetzner
+  postBuild:
+    substitute:
+      APP: *app
+      VOLSYNC_CLAIM: mikrotik-manager-data
+      VOLSYNC_CAPACITY: 5Gi
+      APP_UID: '1000'
+      APP_GID: '1000'

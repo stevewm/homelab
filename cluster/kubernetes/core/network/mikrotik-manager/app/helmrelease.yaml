@@ -94,8 +94,7 @@ spec:
 
     persistence:
       data:
-        accessMode: ReadWriteOnce
-        size: 5Gi
+        existingClaim: mikrotik-manager-data
         globalMounts:
           - path: /app/data
       tmp:
