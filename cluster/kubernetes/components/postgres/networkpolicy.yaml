@@ -18,6 +18,9 @@ spec:
         - matchLabels:
             app.kubernetes.io/name: ${APP}
             app.kubernetes.io/instance: ${APP}
+        - matchLabels:
+            postgres-operator.crunchydata.com/cluster: ${APP}
+            postgres-operator.crunchydata.com/role: pgbouncer
       toPorts:
         - ports:
             - port: '5432'
