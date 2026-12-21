@@ -10,26 +10,27 @@ spec:
       app.kubernetes.io/name: vikunja
       app.kubernetes.io/instance: vikunja
   egress:
-    - toServices:
-        - k8sService:
-            serviceName: vikunja-dragonfly
-            namespace: selfhosted
+    - toEndpoints:
+        - matchLabels:
+            app.kubernetes.io/name: dragonfly
+            app: vikunja-dragonfly
       toPorts:
         - ports:
             - port: '6379'
               protocol: TCP
-    - toServices:
-        - k8sService:
-            serviceName: vikunja-pgbouncer
-            namespace: selfhosted
+    - toEndpoints:
+        - matchLabels:
+            postgres-operator.crunchydata.com/cluster: vikunja
+            postgres-operator.crunchydata.com/role: pgbouncer
       toPorts:
         - ports:
             - port: '5432'
               protocol: TCP
-    - toServices:
-        - k8sService:
-            serviceName: smtp-relay
-            namespace: network
+    - toEndpoints:
+        - matchLabels:
+            app.kubernetes.io/name: smtp-relay
+            app.kubernetes.io/instance: smtp-relay
+            k8s:io.kubernetes.pod.namespace: network
       toPorts:
         - ports:
             - port: '25'
