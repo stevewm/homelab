@@ -3,3 +3,4 @@
 !externalsecret.yaml
 !kustomization.yaml
 !namespace.yaml
+!networkpolicy.yaml

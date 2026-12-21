@@ -5,6 +5,7 @@ kind: Kustomization
 namespace: media
 resources:
   - ./namespace.yaml
+  - ./networkpolicy.yaml
   - ./jellyfin/ks.yaml
   - ./maintainerr/ks.yaml
   - ./seerr/ks.yaml
