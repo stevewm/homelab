@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://k8s-schemas.home-operations.com/cilium.io/ciliumnetworkpolicy_v2.json
+---
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: go-tapo-exporter
+spec:
+  endpointSelector:
+    matchLabels:
+      app.kubernetes.io/name: go-tapo-exporter
+      app.kubernetes.io/instance: go-tapo-exporter
+  ingress:
+    - fromEndpoints:
+        - matchLabels:
+            app.kubernetes.io/name: prometheus
+            k8s:io.kubernetes.pod.namespace: observability
+      toPorts:
+        - ports:
+            - port: '8086'
+              protocol: TCP
+  egress:
+    - toCIDR:
+        - 10.0.0.129/32
+      toPorts:
+        - ports:
+            - port: '80'
+              protocol: TCP
