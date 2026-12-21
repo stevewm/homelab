@@ -12,6 +12,14 @@ spec:
   ingress:
     - fromEndpoints:
         - matchLabels:
+            app.kubernetes.io/name: ${APP}
+            app.kubernetes.io/instance: ${APP}
+      toPorts:
+        - ports:
+            - port: '6379'
+              protocol: TCP
+    - fromEndpoints:
+        - matchLabels:
             app.kubernetes.io/name: dragonfly-operator
             app.kubernetes.io/instance: dragonfly-operator
             k8s:io.kubernetes.pod.namespace: database
