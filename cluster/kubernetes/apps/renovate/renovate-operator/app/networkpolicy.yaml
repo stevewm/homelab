@@ -55,3 +55,11 @@ spec:
             - 10.0.0.0/8
             - 172.16.0.0/12
             - 192.168.0.0/16
+    - toEndpoints:
+        - matchLabels: # OIDC
+            app.kubernetes.io/name: envoy
+            app.kubernetes.io/component: proxy
+            gateway.envoyproxy.io/owning-gateway-name: envoy-internal
+            gateway.envoyproxy.io/owning-gateway-namespace: network
+            gateway.networking.k8s.io/gateway-name: envoy-internal
+            k8s:io.kubernetes.pod.namespace: network
