@@ -39,7 +39,7 @@ spec:
     - name: mise-bin
       image:
         # renovate: datasource=docker
-        reference: ghcr.io/jdx/mise:2026.10.17
+        reference: ghcr.io/jdx/mise:2026.12.14
         pullPolicy: IfNotPresent
   extraVolumeMounts:
     - name: mise-bin
