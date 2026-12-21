@@ -5,6 +5,7 @@ kind: Kustomization
 namespace: downloads
 resources:
   - ./namespace.yaml
+  - ./networkpolicy.yaml
   - ./externalsecret.yaml
   - ./bazarr/ks.yaml
   - ./prowlarr/ks.yaml
