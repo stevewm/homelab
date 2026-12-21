@@ -5,6 +5,7 @@ kind: Kustomization
 namespace: selfhosted
 resources:
   - ./namespace.yaml
+  - ./networkpolicy.yaml
   - ./actual/ks.yaml
   - ./bentopdf/ks.yaml
   - ./cyberchef/ks.yaml

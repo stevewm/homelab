@@ -5,3 +5,4 @@ kind: Kustomization
 namespace: jobs
 resources:
   - ./namespace.yaml
+  - ./networkpolicy.yaml

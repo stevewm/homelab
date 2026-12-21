@@ -5,3 +5,4 @@ kind: Kustomization
 namespace: ci
 resources:
   - ./namespace.yaml
+  - ./networkpolicy.yaml

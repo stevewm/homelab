@@ -33,6 +33,9 @@ spec:
 
     controllers:
       karakeep:
+        labels:
+          ingress.policy.home.arpa/envoy-internal: 'true'
+          egress.policy.home.arpa/deny-all: 'true'
         defaultContainerOptions:
           securityContext:
             allowPrivilegeEscalation: false
@@ -92,6 +95,8 @@ spec:
                 memory: 1Gi
 
       chrome:
+        labels:
+          egress.policy.home.arpa/internet: 'true'
         annotations:
           reloader.stakater.com/auto: 'true'
         containers:

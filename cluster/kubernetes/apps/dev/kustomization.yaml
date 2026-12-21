@@ -6,3 +6,4 @@ namespace: dev
 resources:
   - ./namespace.yaml
   - ./externalsecret.yaml
+  - ./networkpolicy.yaml
