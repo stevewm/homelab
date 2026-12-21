@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://k8s-schemas.home-operations.com/cilium.io/ciliumnetworkpolicy_v2.json
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: ${APP}-postgres
+spec:
+  endpointSelector:
+    matchLabels:
+      postgres-operator.crunchydata.com/cluster: ${APP}
+    matchExpressions:
+      - key: postgres-operator.crunchydata.com/role
+        operator: In
+        values:
+          - master
+          - pgbouncer
+  ingress:
+    - fromEndpoints:
+        - matchLabels:
+            app.kubernetes.io/name: ${APP}
+            app.kubernetes.io/instance: ${APP}
+      toPorts:
+        - ports:
+            - port: '5432'
+              protocol: TCP
