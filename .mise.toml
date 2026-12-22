@@ -63,3 +63,4 @@ shfmt = "3.15.0"
 cosign = "3.1.7"
 "npm:dclint" = "3.1.0"
 jactionlint = { version = "v2.7.2", workflow = "release.yaml" }
+"github:home-operations/flate" = "0.8.2"
