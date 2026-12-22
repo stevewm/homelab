@@ -20,7 +20,7 @@ spec:
     - ../../../../components/volsync/hetzner
   postBuild:
     substitute:
-      APP: *app
+      APP: vintagestory
       VOLSYNC_CLAIM: vintagestory-gamedata
       VOLSYNC_CAPACITY: '25Gi'
       VOLSYNC_SCHEDULE: '0 */2 * * *' # Every 2hrs

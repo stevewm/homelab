@@ -36,4 +36,4 @@ spec:
                   ignore_startup_parameters: default_transaction_isolation
   postBuild:
     substitute:
-      APP: *app
+      APP: vikunja

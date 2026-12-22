@@ -22,7 +22,7 @@ spec:
     - ../../../../components/volsync/hetzner
   postBuild:
     substitute:
-      APP: *app
+      APP: mikrotik-manager
       VOLSYNC_CLAIM: mikrotik-manager-data
       VOLSYNC_CAPACITY: 5Gi
       APP_UID: '1000'

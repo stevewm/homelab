@@ -21,5 +21,5 @@ spec:
     - ../../../../components/sso-secret
   postBuild:
     substitute:
-      APP: *app
+      APP: actual
       VOLSYNC_CLAIM: actual-data

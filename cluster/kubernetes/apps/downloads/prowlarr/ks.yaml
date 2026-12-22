@@ -22,5 +22,5 @@ spec:
     - ../../../../components/volsync/hetzner
   postBuild:
     substitute:
-      APP: *app
+      APP: prowlarr
       VOLSYNC_CLAIM: prowlarr-config

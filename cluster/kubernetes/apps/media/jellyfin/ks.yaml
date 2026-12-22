@@ -22,6 +22,6 @@ spec:
     - ../../../../components/gpu
   postBuild:
     substitute:
-      APP: *app
+      APP: jellyfin
       VOLSYNC_CLAIM: jellyfin-config
       VOLSYNC_CAPACITY: 20Gi

@@ -26,5 +26,5 @@ spec:
     - ../../../../components/volsync/hetzner
   postBuild:
     substitute:
-      APP: *app
+      APP: seerr
       VOLSYNC_CLAIM: jellyseerr-config

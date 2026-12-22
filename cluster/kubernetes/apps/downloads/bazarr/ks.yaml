@@ -24,5 +24,5 @@ spec:
     - ../../../../components/keda/nas-nfs-scaler
   postBuild:
     substitute:
-      APP: *app
+      APP: bazarr
       VOLSYNC_CLAIM: bazarr-config
