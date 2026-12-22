@@ -7,10 +7,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: envoy-gateway
-      app.kubernetes.io/part-of: envoy-gateway
   interval: 30m
   retryInterval: 2m
   timeout: 5m
@@ -33,11 +29,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: envoy-gateway-gateway
-      app.kubernetes.io/part-of: envoy-gateway
-      app.kubernetes.io/component: gateway
   interval: 30m
   retryInterval: 2m
   timeout: 5m

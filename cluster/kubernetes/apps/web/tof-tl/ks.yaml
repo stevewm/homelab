@@ -7,9 +7,6 @@ metadata:
   namespace: web
 spec:
   targetNamespace: web
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: tof-tl
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/apps/web/tof-tl/app

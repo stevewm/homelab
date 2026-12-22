@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace media
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: &app jellyfin
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/apps/media/jellyfin/app

@@ -7,11 +7,6 @@ metadata:
   namespace: &namespace database
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: *app
-      app.kubernetes.io/part-of: dragonfly
-      app.kubernetes.io/component: operator
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/database/dragonfly/operator

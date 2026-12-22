@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace downloads
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: &app sabnzbd
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/apps/downloads/sabnzbd/app

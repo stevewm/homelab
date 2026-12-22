@@ -7,9 +7,6 @@ metadata:
   namespace: flux-system
 spec:
   targetNamespace: flux-system
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: flux-instance
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/flux-system/flux-instance

@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: cf-dyndns
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/network/cf-dyndns/app

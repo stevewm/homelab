@@ -7,10 +7,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: external-dns
-      app.kubernetes.io/instance: pihole
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/network/external-dns/pihole
@@ -34,10 +30,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: external-dns
-      app.kubernetes.io/instance: cloudflare
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/network/external-dns/cloudflare

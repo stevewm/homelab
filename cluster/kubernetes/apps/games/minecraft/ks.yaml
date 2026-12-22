@@ -7,10 +7,6 @@ metadata:
   namespace: &namespace games
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: &app minecraft
-      app.kubernetes.io/instance: survival
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/apps/games/minecraft/app

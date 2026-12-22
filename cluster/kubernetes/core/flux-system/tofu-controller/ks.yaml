@@ -7,10 +7,6 @@ metadata:
   namespace: flux-system
 spec:
   targetNamespace: flux-system
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: tofu-controller
-      app.kubernetes.io/part-of: flux-operator
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/flux-system/tofu-controller/app
@@ -30,10 +26,6 @@ metadata:
   namespace: flux-system
 spec:
   targetNamespace: flux-system
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: terraform
-      app.kubernetes.io/part-of: tofu-controller
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/flux-system/tofu-controller/terraform

@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace observability
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: smartctl-exporter
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/observability/smartctl-exporter/app

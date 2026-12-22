@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace kube-system
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: cilium
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/kube-system/cilium/app
@@ -29,9 +26,6 @@ metadata:
   namespace: &namespace kube-system
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: cilium
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/kube-system/cilium/config
@@ -53,9 +47,6 @@ metadata:
   namespace: &namespace kube-system
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: cilium
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/kube-system/cilium/networkpolicies

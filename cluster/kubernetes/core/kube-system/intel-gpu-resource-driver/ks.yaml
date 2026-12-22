@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace kube-system
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: intel-gpu-resource-driver
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/kube-system/intel-gpu-resource-driver/app
@@ -18,4 +15,3 @@ spec:
     kind: GitRepository
     name: homelab
     namespace: flux-system
-  wait: false

@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace observability
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: speedtest-exporter
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/apps/observability/speedtest-exporter/app

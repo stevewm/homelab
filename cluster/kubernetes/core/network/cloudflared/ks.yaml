@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: cloudflared
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/network/cloudflared/app

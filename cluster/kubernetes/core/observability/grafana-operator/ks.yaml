@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace observability
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: grafana-operator
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/observability/grafana-operator/app
@@ -31,9 +28,6 @@ metadata:
   namespace: &namespace observability
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: &app grafana-operator
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/observability/grafana-operator/instance

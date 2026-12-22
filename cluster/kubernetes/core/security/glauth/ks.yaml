@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace security
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: glauth
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/security/glauth/app

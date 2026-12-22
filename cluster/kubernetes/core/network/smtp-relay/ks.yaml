@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace network
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: smtp-relay
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/network/smtp-relay/app

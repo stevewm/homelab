@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace system
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: keda
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/system/keda/app

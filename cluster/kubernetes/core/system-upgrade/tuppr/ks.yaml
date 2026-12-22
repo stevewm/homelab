@@ -7,9 +7,6 @@ metadata:
   namespace: &namespace system-upgrade
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: tuppr
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/system-upgrade/tuppr/app
@@ -28,9 +25,6 @@ metadata:
   namespace: &namespace system-upgrade
 spec:
   targetNamespace: *namespace
-  commonMetadata:
-    labels:
-      app.kubernetes.io/name: tuppr
   interval: 30m
   timeout: 5m
   path: ./cluster/kubernetes/core/system-upgrade/tuppr/upgrades
