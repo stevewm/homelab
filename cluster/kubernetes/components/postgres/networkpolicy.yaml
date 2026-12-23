@@ -16,6 +16,14 @@ spec:
   ingress:
     - fromEndpoints:
         - matchLabels:
+            postgres-operator.crunchydata.com/cluster: ${APP}
+            postgres-operator.crunchydata.com/role: pgbackrest
+      toPorts:
+        - ports:
+            - port: '8432'
+              protocol: TCP
+    - fromEndpoints:
+        - matchLabels:
             app.kubernetes.io/name: ${APP}
             app.kubernetes.io/instance: ${APP}
         - matchLabels:
