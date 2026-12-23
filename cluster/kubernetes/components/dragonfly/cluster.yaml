@@ -7,6 +7,7 @@ metadata:
 spec:
   image: docker.dragonflydb.io/dragonflydb/dragonfly:v2.2.1@sha256:13b8a91b68ff16a72f1639f4190524d02a4b8854357507e0f48af7d2c2f5325e
   replicas: 1
+  serviceAccountName: ${APP}-dragonfly
   args:
     - '--maxmemory=$(MAX_MEMORY)Mi'
     - '--proactor_threads=2'
