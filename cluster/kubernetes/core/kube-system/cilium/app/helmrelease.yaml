@@ -112,14 +112,6 @@ spec:
       ui:
         enabled: true
         rollOutPods: true
-        httpRoute:
-          enabled: true
-          parentRefs:
-            - name: envoy-internal
-              namespace: network
-              sectionName: https
-          hostnames:
-            - cni.stevewm.dev
 
       relay:
         enabled: true
