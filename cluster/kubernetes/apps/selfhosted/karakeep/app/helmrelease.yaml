@@ -30,6 +30,8 @@ spec:
         runAsNonRoot: true
         fsGroup: 1000
         fsGroupChangePolicy: 'OnRootMismatch'
+        seccompProfile:
+          type: RuntimeDefault
 
     controllers:
       karakeep:
@@ -112,6 +114,7 @@ spec:
               - --disable-blink-features=AutomationControlled
               - --window-size=1440,900
             securityContext:
+              allowPrivilegeEscalation: false
               capabilities:
                 drop:
                   - ALL
@@ -160,6 +163,10 @@ spec:
                 memory: 1Gi
               limits:
                 memory: 4Gi
+            securityContext:
+              allowPrivilegeEscalation: false
+              capabilities:
+                drop: [ALL]
 
     service:
       karakeep:
