@@ -92,6 +92,36 @@ spec:
               - --period=24h
               - --root=/addons
               - --git-config=safe.directory:/addons
+              - --http-bind=:8080
+            probes:
+              liveness:
+                enabled: true
+                custom: true
+                spec:
+                  httpGet:
+                    path: /
+                    port: 8080
+                  periodSeconds: 30
+                  timeoutSeconds: 1
+              readiness:
+                enabled: true
+                custom: true
+                spec:
+                  httpGet:
+                    path: /
+                    port: 8080
+                  periodSeconds: 10
+                  timeoutSeconds: 1
+              startup:
+                enabled: true
+                custom: true
+                spec:
+                  httpGet:
+                    path: /
+                    port: 8080
+                  failureThreshold: 60
+                  periodSeconds: 10
+                  timeoutSeconds: 1
             resources:
               requests:
                 cpu: 10m
