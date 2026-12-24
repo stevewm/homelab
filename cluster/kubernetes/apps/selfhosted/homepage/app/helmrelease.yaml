@@ -55,7 +55,7 @@ spec:
           homepage:
             image:
               repository: ghcr.io/gethomepage/homepage
-              tag: v2.10.0@sha256:0faaf674005720770dfb9ecd96776c34a31d0158e69ec6655e2bfbee58bdad5f
+              tag: v2.11.0@sha256:c9971307e471765dcab92e25358c9c0842abda442d8e03ff43d00d0eb03b1873
             probes:
               startup:
                 enabled: true
