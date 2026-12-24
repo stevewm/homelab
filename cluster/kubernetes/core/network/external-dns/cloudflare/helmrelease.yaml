@@ -34,7 +34,7 @@ spec:
     serviceMonitor:
       enabled: true
 
-    logLevel: debug
+    logLevel: info
     triggerLoopOnEvent: true
 
     policy: sync

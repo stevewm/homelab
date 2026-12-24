@@ -72,9 +72,10 @@ spec:
               readiness: *probes
             resources:
               requests:
+                memory: 300Mi
                 cpu: 10m
               limits:
-                memory: 2Gi
+                memory: 800Mi
 
     service:
       seerr:

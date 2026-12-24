@@ -57,7 +57,7 @@ spec:
               BASE_URL: https://eat.stevewm.dev
               DAILY_SCHEDULE_TIME: 05:00
               ALLOW_SIGNUP: 'false'
-              LOG_LEVEL: debug
+              LOG_LEVEL: info
               # Authelia
               OIDC_AUTH_ENABLED: 'true'
               OIDC_SIGNUP_ENABLED: 'true'
