@@ -404,50 +404,50 @@ url_api = "https://api.github.com/repos/helmfile/helmfile/releases/assets/864925
 provenance = "github-attestations"
 
 [[tools."github:home-operations/flate"]]
-version = "0.8.2"
+version = "0.8.3"
 backend = "github:home-operations/flate"
-specifiers = ["0.8.2"]
+specifiers = ["v0.8.3"]
 
 [tools."github:home-operations/flate"."platforms.linux-arm64"]
-checksum = "sha256:f7397ec4f0bc5dd490619497338c04b0771a59814c875be104def7dc3c26e741"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362517"
+checksum = "sha256:da3ac2c90d18eda82d9c7277dac2e5e9ee5ebee07a5f6fad77dcd89e4d9ef8a9"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409787"
 provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.linux-arm64-musl"]
-checksum = "sha256:f7397ec4f0bc5dd490619497338c04b0771a59814c875be104def7dc3c26e741"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362517"
+checksum = "sha256:da3ac2c90d18eda82d9c7277dac2e5e9ee5ebee07a5f6fad77dcd89e4d9ef8a9"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409787"
 provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.linux-x64"]
-checksum = "sha256:04ace7eae3a7f4ed3b3636ce08aeb5f5146866476501005c820efbde0656f2a1"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362512"
+checksum = "sha256:b014584efef9ce2f6525f0c08ba5aaba6ee17310721b94ffe38d6c8bc44ef322"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409782"
 provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.linux-x64-musl"]
-checksum = "sha256:04ace7eae3a7f4ed3b3636ce08aeb5f5146866476501005c820efbde0656f2a1"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362512"
+checksum = "sha256:b014584efef9ce2f6525f0c08ba5aaba6ee17310721b94ffe38d6c8bc44ef322"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409782"
 provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.macos-arm64"]
-checksum = "sha256:cc64c10e315d163066719a962e3284d946ea7c794f093cc06e47464c056429ab"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362507"
+checksum = "sha256:8c38f9f2bc67671a2ea20411dd930ed662334315a2469bff7d385a75f0f47c13"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409786"
 provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.macos-x64"]
-checksum = "sha256:1d7722dc35bbc735b33ba88a90ce2e4123c25d16f5083ea5c69eb009c9a16c24"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362506"
+checksum = "sha256:979d1659dc0bdbedd9309063e1f47301db110a523f1dab7b81c88164bdac8c45"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409784"
 provenance = "github-attestations"
 
 [tools."github:home-operations/flate"."platforms.windows-x64"]
-checksum = "sha256:aedcc679ba70a4b390f84af073f209f0aa54a674a829055769cfd6544608a22e"
-url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0.8.2_windows_amd64.zip"
-url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362720"
+checksum = "sha256:f7ad5e213074a006147842cdbd641e0b95fa337fefb1778267d69d77ae8900bc"
+url = "https://github.com/home-operations/flate/releases/download/v0.8.3/flate_0.8.3_windows_amd64.zip"
+url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/931409951"
 provenance = "github-attestations"
 
 [[tools."github:kubescape/kubescape"]]
@@ -498,50 +498,50 @@ url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/6403
 provenance = "github-attestations"
 
 [[tools."github:siderolabs/talos"]]
-version = "1.14.9"
+version = "1.15.0"
 backend = "github:siderolabs/talos"
-specifiers = ["v1.14.9"]
+specifiers = ["v1.15.0"]
 
 [tools."github:siderolabs/talos"."platforms.linux-arm64"]
-checksum = "sha256:e75450661b8c3a814272feebb73c206abe6c35a6a14e7ae2411ba0acef835129"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-linux-arm64"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321062"
+checksum = "sha256:039f7b831dabb96a7811d9e7330a974e9cbf16d6e6f81406a54b1a47ec146399"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-linux-arm64"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952077"
 provenance = "github-attestations"
 
 [tools."github:siderolabs/talos"."platforms.linux-arm64-musl"]
-checksum = "sha256:e75450661b8c3a814272feebb73c206abe6c35a6a14e7ae2411ba0acef835129"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-linux-arm64"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321062"
+checksum = "sha256:039f7b831dabb96a7811d9e7330a974e9cbf16d6e6f81406a54b1a47ec146399"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-linux-arm64"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952077"
 provenance = "github-attestations"
 
 [tools."github:siderolabs/talos"."platforms.linux-x64"]
-checksum = "sha256:08a909d44f01b9e808734cef4d06c8968b98c4518af2a26f98bcbd21c7e112f8"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-linux-amd64"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321059"
+checksum = "sha256:609de34d0484df86edd70c75b6718e5de7260f11ca7b55cd68bc629d8fccd8da"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-linux-amd64"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952055"
 provenance = "github-attestations"
 
 [tools."github:siderolabs/talos"."platforms.linux-x64-musl"]
-checksum = "sha256:08a909d44f01b9e808734cef4d06c8968b98c4518af2a26f98bcbd21c7e112f8"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-linux-amd64"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321059"
+checksum = "sha256:609de34d0484df86edd70c75b6718e5de7260f11ca7b55cd68bc629d8fccd8da"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-linux-amd64"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952055"
 provenance = "github-attestations"
 
 [tools."github:siderolabs/talos"."platforms.macos-arm64"]
-checksum = "sha256:2a2452656e27e021e347b5b71c36710c59ec660c0d9cd342125d0b89df9b83ea"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-darwin-arm64"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321145"
+checksum = "sha256:09128abdc02211ad46ff4061fddb35e677f899b01cb4d27eb88029a0a9fe88e6"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-darwin-arm64"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952098"
 provenance = "github-attestations"
 
 [tools."github:siderolabs/talos"."platforms.macos-x64"]
-checksum = "sha256:c0c320d5b976e32d46a8db1f73af01a246c295424a5747280b39dcf2f3764f6d"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-darwin-amd64"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321088"
+checksum = "sha256:159d7bc16ed1bf167b695bbf452037293d9cdc5b12621b22ff3b7666e6d4b4a7"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-darwin-amd64"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952054"
 provenance = "github-attestations"
 
 [tools."github:siderolabs/talos"."platforms.windows-x64"]
-checksum = "sha256:9183a76b38de98e0c21e40149571a5f43a27d55e06c44e5a2ae2180ff6f84681"
-url = "https://github.com/siderolabs/talos/releases/download/v1.14.9/talosctl-windows-amd64.exe"
-url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/921321060"
+checksum = "sha256:e7c6b765d51236939f2cf51ff654512528c79b3fa9aa43c579f4ab3720f501f0"
+url = "https://github.com/siderolabs/talos/releases/download/v1.15.0/talosctl-windows-amd64.exe"
+url_api = "https://api.github.com/repos/siderolabs/talos/releases/assets/927952043"
 provenance = "github-attestations"
 
 [[tools."github:stern/stern"]]
@@ -1101,10 +1101,10 @@ backend = "npm:dclint"
 specifiers = ["3.1.0"]
 
 [[tools."npm:renovate"]]
-version = "45.48.4"
-aube = { path = ".mise/locks/npm-renovate/45.48.4~dd67d2de", digest = "sha256:1656c8647756f30404d22017e0fe3b8444f0e8de410aefa9d7f0cb55725faa68" }
+version = "45.51.1"
+aube = { path = ".mise/locks/npm-renovate/45.51.1~dd67d2de", digest = "sha256:a85121fe84b0e54a1c74c2ffb6673122e1b8bf1a1d85986ea98a3653ece78255" }
 backend = "npm:renovate"
-specifiers = ["45.48.4"]
+specifiers = ["45.51.1"]
 
 [tools."npm:renovate".options]
 trust_policy_excludes = '["@yarnpkg/libzip"]'
@@ -1113,51 +1113,51 @@ trust_policy_excludes = '["@yarnpkg/libzip"]'
 repository = "github.com/renovatebot/renovate"
 
 [[tools.opentofu]]
-version = "1.13.12"
+version = "1.13.13"
 backend = "aqua:opentofu/opentofu"
-specifiers = ["1.13.12"]
+specifiers = ["1.13.13"]
 
 [tools.opentofu."platforms.linux-arm64"]
-checksum = "sha256:527353c62e14b9204064511e0b41edf01891e920f4ae916bf729513ac850ddc1"
+checksum = "sha256:379df860e3b0961bb78d25762a6ef2b670a461cf40df4da9684221b4d9625a8e"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896042692"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922255874"
 
 [tools.opentofu."platforms.linux-arm64-musl"]
-checksum = "sha256:527353c62e14b9204064511e0b41edf01891e920f4ae916bf729513ac850ddc1"
+checksum = "sha256:379df860e3b0961bb78d25762a6ef2b670a461cf40df4da9684221b4d9625a8e"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896042692"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922255874"
 
 [tools.opentofu."platforms.linux-x64"]
-checksum = "sha256:febcebe26ebe2929634b30af516666aa37ca41a96d327c05282180e3f135eaa7"
+checksum = "sha256:a3abfbe70027d0fe860b3c47d8fb4cdc7c306a74cc7ffaf1761cd7a99234088f"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896042155"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922254670"
 
 [tools.opentofu."platforms.linux-x64-musl"]
-checksum = "sha256:febcebe26ebe2929634b30af516666aa37ca41a96d327c05282180e3f135eaa7"
+checksum = "sha256:a3abfbe70027d0fe860b3c47d8fb4cdc7c306a74cc7ffaf1761cd7a99234088f"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896042155"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922254670"
 
 [tools.opentofu."platforms.macos-arm64"]
-checksum = "sha256:12f61c1179823f2026f62c98c47bbb1a877e6a0b31a895adb864ede393dab655"
+checksum = "sha256:adc367bc4250e6654d937750c45c9d07eab312ada42dabbb9c5d52faaa0e1268"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896041375"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922252302"
 
 [tools.opentofu."platforms.macos-x64"]
-checksum = "sha256:b6c95b9491f2c724a9a74c654e71a627a3a81a347543733f47bc2c9bce7e51ac"
+checksum = "sha256:a6af28fad7da89039391e2b5f9b1fc98ea022c974f839f00b12caee41a102530"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_darwin_amd64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896041362"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922252301"
 
 [tools.opentofu."platforms.windows-x64"]
-checksum = "sha256:671e55548bfb619793a1bc0f52c01f0f040a7c48696de4d973689871f429e5b9"
+checksum = "sha256:673b2b4ceb26ed53a72ff12f66deba083d0f67f6acedd37974111a44372173c4"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.12/tofu_1.13.12_windows_amd64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/896043207"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_windows_amd64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922257110"
 
 [[tools.oxfmt]]
 version = "0.81.0"
