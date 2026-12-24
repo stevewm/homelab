@@ -34,7 +34,7 @@ kustomize = "5.8.3"
 "github:cilium/hubble" = "v1.20.6"
 
 # Talos
-"github:siderolabs/talos" = "v1.14.9"
+"github:siderolabs/talos" = "v1.15.0"
 
 # Tools
 "cargo:minijinja-cli" = "3.1.0"
@@ -43,7 +43,7 @@ kustomize = "5.8.3"
 gum = "2.0.2"
 jq = "1.8.2"
 just = "1.60.0"
-opentofu = "1.13.12"
+opentofu = "1.13.13"
 yq = "4.55.1"
 
 # Linting
@@ -51,7 +51,7 @@ yq = "4.55.1"
 "github:terror/just-lsp" = "0.13.1"
 "github:zavoloklom/docker-compose-linter" = "3.1.0"
 hk = "2.18.0"
-"npm:renovate" = { version = "45.48.4", trust_policy_excludes = [
+"npm:renovate" = { version = "45.51.1", trust_policy_excludes = [
   "@yarnpkg/libzip",
 ] }
 oxfmt = "0.81.0"
@@ -63,4 +63,4 @@ shfmt = "3.15.0"
 cosign = "3.1.7"
 "npm:dclint" = "3.1.0"
 jactionlint = { version = "v2.7.2", workflow = "release.yaml" }
-"github:home-operations/flate" = "0.8.2"
+"github:home-operations/flate" = "v0.8.3"
