@@ -450,6 +450,53 @@ url = "https://github.com/home-operations/flate/releases/download/v0.8.2/flate_0
 url_api = "https://api.github.com/repos/home-operations/flate/releases/assets/822362720"
 provenance = "github-attestations"
 
+[[tools."github:kubescape/kubescape"]]
+version = "4.0.16"
+backend = "github:kubescape/kubescape"
+specifiers = ["4.0.16"]
+
+[tools."github:kubescape/kubescape"."platforms.linux-arm64"]
+checksum = "sha256:8d8d2cf6757eb81680e0e65b9134d92f463979b6b606e6ff1bd4bedccaae043d"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394590"
+provenance = "github-attestations"
+
+[tools."github:kubescape/kubescape"."platforms.linux-arm64-musl"]
+checksum = "sha256:8d8d2cf6757eb81680e0e65b9134d92f463979b6b606e6ff1bd4bedccaae043d"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394590"
+provenance = "github-attestations"
+
+[tools."github:kubescape/kubescape"."platforms.linux-x64"]
+checksum = "sha256:71ed716b13487a6fa57500af6b191ee7fd51eb0b31809ea5994a696b1f36f874"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394575"
+provenance = "github-attestations"
+
+[tools."github:kubescape/kubescape"."platforms.linux-x64-musl"]
+checksum = "sha256:71ed716b13487a6fa57500af6b191ee7fd51eb0b31809ea5994a696b1f36f874"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394575"
+provenance = "github-attestations"
+
+[tools."github:kubescape/kubescape"."platforms.macos-arm64"]
+checksum = "sha256:043aba1d56a20136ba437857fd1697432fa411e80c3a8a61f7055efd17ab52da"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394582"
+provenance = "github-attestations"
+
+[tools."github:kubescape/kubescape"."platforms.macos-x64"]
+checksum = "sha256:f6e2c7626110ecf9cc4a58a497bde371e566d17040b00265b15503b5ae2db999"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394585"
+provenance = "github-attestations"
+
+[tools."github:kubescape/kubescape"."platforms.windows-x64"]
+checksum = "sha256:78478fda5a91ac9c8f76ef068314f941946d3130ba6e5fef7a25a12639712507"
+url = "https://github.com/kubescape/kubescape/releases/download/v4.0.16/kubescape_4.0.16_windows_amd64.tar.gz"
+url_api = "https://api.github.com/repos/kubescape/kubescape/releases/assets/640394583"
+provenance = "github-attestations"
+
 [[tools."github:siderolabs/talos"]]
 version = "1.14.9"
 backend = "github:siderolabs/talos"

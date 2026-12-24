@@ -31,6 +31,12 @@ local linters = new Mapping<String, Step> {
     fix = "dclint {{ files }} --config " + config + "/dclint.yaml --fix"
   }
 
+  ["deadvalues"] {
+    glob = List("**/helmrelease.yaml")
+    check =
+      "for file in {{files}}; do deadvalues check --app \"$file\" --fail-on dead || exit $?; done"
+  }
+
   ["renovate-config"] {
     glob = List(".github/renovate.json5", ".github/renovate/*.json5")
     check = "renovate-config-validator {{ files }}"
