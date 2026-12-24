@@ -105,7 +105,7 @@ spec:
           chrome:
             image:
               repository: ghcr.io/karakeep-app/karakeep-chrome
-              tag: 158.0.8127.88-r1-amd64@sha256:910f5bf8f49c27cf7a1f2cb24369c9680fe3e0221d47965048f9fa0dc438f679
+              tag: 159.0.8154.112-r1-amd64@sha256:0155041de8b2d438b8daad23866ffec53e1d148c18ee3760e221177dd865031b
             args:
               - --headless
               - --disable-gpu
