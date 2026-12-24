@@ -32,6 +32,7 @@ jobs:
           persist-credentials: false
 
       - uses: actions/labeler@bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13 # v7
+        if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
         with:
           configuration-path: '.github/labeler.yaml'
           sync-labels: true
