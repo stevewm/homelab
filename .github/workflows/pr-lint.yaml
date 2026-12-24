@@ -91,11 +91,15 @@ jobs:
             https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDJveWtyeXVtMzQ5aGUycDJsa2p5ODJ1cGNmcGMwZzNpd2ZveWs5dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Nx3PN1kaLGe94CJb2A/giphy.gif
 
       - id: set_message
+        env:
+          LINT_RESULT: ${{ needs.lint.result }}
+          SUCCESS_GIF: ${{ steps.success_gif.outputs.selected }}
+          FAILURE_GIF: ${{ steps.failure_gif.outputs.selected }}
         run: |
-          if [ "${{ needs.lint.result }}" == "success" ]; then
-            echo "message=✅ Linting **PASSED!** ✅<br /><br /> ![pass](${{ steps.success_gif.outputs.selected }})" >> "$GITHUB_OUTPUT"
+          if [ "$LINT_RESULT" == "success" ]; then
+            echo "message=✅ Linting **PASSED!** ✅<br /><br /> ![pass]($SUCCESS_GIF)" >> "$GITHUB_OUTPUT"
           else
-            echo "message=❌ Linting **FAILED!** ❌<br /><br /> ![fail](${{ steps.failure_gif.outputs.selected }})" >> "$GITHUB_OUTPUT"
+            echo "message=❌ Linting **FAILED!** ❌<br /><br /> ![fail]($FAILURE_GIF)" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Post PR comment
