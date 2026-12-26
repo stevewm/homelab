@@ -50,8 +50,8 @@ yq = "4.55.1"
 "github:guarnz/deadvalues" = "0.1.9"
 "github:terror/just-lsp" = "0.13.1"
 "github:zavoloklom/docker-compose-linter" = "3.1.0"
-hk = "2.18.0"
-"npm:renovate" = { version = "45.51.1", trust_policy_excludes = [
+hk = "2.19.0"
+"npm:renovate" = { version = "45.54.6", trust_policy_excludes = [
   "@yarnpkg/libzip",
 ] }
 oxfmt = "0.81.0"
