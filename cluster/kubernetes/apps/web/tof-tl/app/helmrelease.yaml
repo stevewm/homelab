@@ -48,7 +48,7 @@ spec:
           tof-tl:
             image:
               repository: ghcr.io/stevewm/tof-map
-              tag: latest@sha256:c23814f7b2aad81fd005645b70ab3b8b32c54e8ba65f36042defa4d115ec7e17
+              tag: latest@sha256:75f3cebf90c322321372f3a1863e84a54c1162406a9327aafab24541c2410655
             probes:
               liveness: &probes
                 enabled: true
