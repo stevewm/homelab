@@ -50,7 +50,7 @@ spec:
           mikrotik-manager:
             image:
               repository: ghcr.io/hreskiv/mikr
-              tag: 2.18.0@sha256:75e8f3025b7bc019e3efce33f94b7be6ff538885dc58e28be7fe1d540e09eacd
+              tag: 2.19.1@sha256:9e28db1478ea3d9369a817a1940cd41b4e24982c297e2f946cd2f06032b97298
             env:
               STORAGE_ADAPTER: sqlite
             probes:
